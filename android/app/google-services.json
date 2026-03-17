@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186570365471",
+    "project_id": "mrmostafa-f1c3a",
+    "storage_bucket": "mrmostafa-f1c3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186570365471:android:f1a7b88effebfff97f932a",
+        "android_client_info": {
+          "package_name": "com.example.youtube_player_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL4EO-EBOqio5ZXD9q0MnRt90lvIr9XYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
